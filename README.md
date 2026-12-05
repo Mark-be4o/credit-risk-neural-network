@@ -72,6 +72,10 @@ jupyter notebook
 - Add SHAP or permutation feature importance.
 - Evaluate on customers with only 1-2 months of history.
 
+## License
+
+MIT, see [LICENSE](LICENSE).
+
 ## Author
 
 Mark Ayman · [GitHub](https://github.com/Mark-be4o)
